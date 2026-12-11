@@ -7,7 +7,7 @@ const LETTER = [
   "",
   "Here's the one thing I know: the first mistake was an accident. The second was me trying not to feel the first. Tonight, don't touch anything. Close the app.",
   "",
-  "You told someone, which I never did. Whatever your number is, I lost more than that and I'm still here, still buying coffee. Tomorrow it's on me, and we'll go through it together.",
+  "You told someone, which I never did. Whatever your number is, I've been through it and I'm still here. Tomorrow coffee's on me, and we'll go through it together.",
   "",
   "Ben",
 ].join("\n");
